@@ -3,7 +3,7 @@
 -   testlayer1 is able to test layer1 implementations without using any upper layers (layer2/layer3)
 -   it opens a connection to layer1 in NT mode
 -   it assumes that every frame send down to S0 bus is looped back immediatly and can be received by the RX fifos
-    -   this can be achieved by plugging an [Cross connector](/colognechip/mISDN/wiki/Cross-connector) to the devices' S0 port
+    -   this can be achieved by plugging an [Cross connector](/colognechip/mISDNuser/wiki/Cross-Connector) to the devices' S0 port
 -   this way a full D- and all B-Channel fifo test with adjustable packet sizes can be performed
 -   testlayer1 offers HDLC and TRANSPARENT data loop tests
 
