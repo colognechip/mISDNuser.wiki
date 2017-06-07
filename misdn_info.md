@@ -1,4 +1,3 @@
-**misdn_info**
 * lists all mISDN devices/ports currently registered at your mISDN core
 * [source code: info.c](https://github.com/colognechip/mISDNuser/blob/master/tools/info.c)
 
